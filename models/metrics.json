@@ -1,0 +1,11 @@
+{
+  "dataset": "Fashion-MNIST",
+  "test_loss": 0.2437,
+  "test_accuracy": 0.9153,
+  "epochs_run": 10,
+  "batch_size": 32,
+  "validation_split": 0.2,
+  "trainable_parameters": 421642,
+  "training_seconds": 369.5,
+  "tensorflow_version": "2.21.0"
+}
